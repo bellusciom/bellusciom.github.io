@@ -31,6 +31,18 @@ MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
 
   <!-- EDIT ME: project description — adjust or extend as you like. -->
   <p>
+    I have been a minesweeper fanatic for several years, currently with a ranked 
+    time of 17 seconds sitting at 29th in the world on the speedrun.com leaderboard.
+    My fascination with the game of minesweeper developed because of how simple the rules
+    are to understand, but how the massive combinatorial potential of the game requires you to adapt how
+    you apply those rules on the fly and develop your own understanding of the logic
+    underlying various scenarios. As I became more adept at the game and developed my
+    own understanding of the logic, I wanted to more explicitly describe the method
+    by which I can solve these minesweeper grids. This algorithm is the culmination of
+    that effort and needless to say, it has far outpaced me.
+  </p>
+  
+  <p>
     The solver works on the boundary between revealed and hidden territory. Each
     revealed number is a constraint on its $3 \times 3$ neighborhood, and three
     rules are applied in order of strength. If a cell's count equals its hidden
